@@ -9,10 +9,10 @@ import org.testng.annotations.Test;
 import io.restassured.module.jsv.JsonSchemaValidator;
 
 public class E06a_JSONSchemaValidation {
-
+	
 	//Response validation - validating the data in the response
 	//Schema Validation - focus on type of data we are getting - is nothing but whether data type is given prorply or not (like name is string, id is integer......)
-
+	
 	//to convert JSON to JSON Schema - https://jsonformatter.org/json-to-jsonschema
 	
 	@Test
@@ -24,7 +24,7 @@ public class E06a_JSONSchemaValidation {
 		// N: json file must be in { "store":{ "book":[{},{},{}...]}} hierarchy and after converting json-jsonschema remove store part
 
 		given()
-		
+
 		.when()
 			.get("http://localhost:3000/store")	//F:\JSON Files\jsonForSchema.json
 		.then()
